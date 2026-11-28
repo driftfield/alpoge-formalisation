@@ -123,3 +123,87 @@ in this repo's palette. The design elements borrowed from the survey:
 - Labels in-frame, minimal: "σ = ½" riding the line, each zero's
   height beside its beam, and "log |ζ(σ + it)|" as a caption. No axes
   furniture, no legend box.
+
+## 5. Design intents for the candidate set
+
+The content every candidate must carry is a single claim: **every
+nontrivial zero lies on one line, σ = ½**. Each candidate is a
+different idea for making a mathematician feel that claim in the
+first second — not a different camera on the same idea. The set:
+
+### C1 — The river of light (3D surface flyover) — `zeta_3d.py`
+*First second:* a dark blue terrain with a river of gold light running
+down its centre; ahead, a beam of light stands where the river plunges
+into a well.
+*Why the idiom carries the claim:* the terrain is log |ζ| over the
+strip (the landscape of Wikipedia's RH lead image); the river is the
+critical line traced on it (Wikipedia's 3D animation); the beams are
+the zeros (heyprof's needles). The camera travels along the line, so
+the viewer's whole journey is: follow the line, meet a zero, follow
+the line, meet a zero. Every well the river falls into is on the
+river. The claim is enacted as a journey, not stated as a caption.
+*What the celebrated versions do that we keep:* log compression
+(Castillo), an on-surface line in a contrasting colour (Wikipedia
+animation, Janssen's highlighted facets), markers that survive scale
+(heyprof).
+
+### C2 — The speared spiral (3D value-curve) — `zeta_spiral.py`
+*First second:* a luminous spiral winding up a straight glowing
+needle; at nine heights the spiral passes exactly through the needle,
+and each pass flares.
+*Why the idiom carries the claim:* this is the image of the critical
+line under ζ — the plot of ζ(½ + it) in the value plane, extruded
+along t (Wikipedia's `Zeta_polar.svg` spiral, made 3D as in its
+Riemann3d animation). A zero is not a feature of a landscape here; it
+is an event — the curve hitting the origin. The needle (the origin,
+drawn as one straight axis) is speared again and again, and the
+heights are labelled: 14.13, 21.02, 25.01, … The eye grasps "the
+curve only ever touches the axis at these points" without a word of
+explanation, because touching is visible.
+*Difference from C1:* C1 graphs |ζ| over the strip (where the zeros
+are); C2 plots ζ itself along the line (what the function does). One
+is terrain, the other is a trajectory.
+
+### C3 — The colonnade (zeros as spires in darkness) — `zeta_spires.py`
+*First second:* darkness, one gold line ruled across the dark,
+nine columns of light standing on it in a row — and nothing else,
+anywhere.
+*(Build note: the first version stood the spires on a ground plane;
+the plane fought the light elements in matplotlib's depth sorting,
+and removing it made the scene stronger — the strip is now only the
+three ruled lines in the dark.)*
+*Why the idiom carries the claim:* by subtraction. The strip is
+present only as two faint ruled edges (σ = 0 and σ = 1); the line is
+its centre; the zeros are monuments on the centre line. The
+hypothesis is the emptiness: a mathematician's eye automatically
+scans the rest of the strip for a tenth light off the line, and there
+isn't one. Negative space states "all of them, and no others, on this
+line" more starkly than any surface can.
+*Difference from C1/C2:* no function values are drawn at all — only
+the zeros, the line, and the strip that bounds them. It is the claim
+as a poster, where the others are the claim as a place (C1) and as an
+event (C2).
+
+### C4 — Midnight domain colouring (still hero) — `zeta_domain.py`
+*First second:* a horizontal band of deep colour shot through with
+pinwheels, every pinwheel centred exactly on one thin gold thread
+running the length of the band.
+*Why the idiom carries the claim:* domain colouring is the
+mathematician's native portrait of a complex function (Wikipedia's
+hero image for ζ). A zero is where every hue meets — a phase
+singularity — and here the singularities are strung on the thread
+σ = ½ like beads. Graded for this repo: hue = arg ζ at reduced
+saturation, brightness driven by log |ζ| so the wells stay dark, the
+thread in gold. The claim reads as pattern: pinwheels, all on the
+thread, none off it.
+*Difference:* the only flat, chromatic candidate; it shows phase,
+which none of the others encode, and it is a still — it must win in
+one frozen frame, with no motion to help it.
+
+### The bar, applied
+A candidate ships only if both halves hold in its stills: striking
+enough to stop a scroll (light, depth, one unforgettable element),
+and decodable at a glance (line, zeros, and what the surface/curve/
+colour is, with no legend). A candidate that fails either half is
+dropped, not padded in.
+

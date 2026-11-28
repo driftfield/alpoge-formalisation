@@ -27,8 +27,8 @@ Usage:
     python3 zeta_3d.py frames    # all frames -> /tmp/zeta3d_frames/
     python3 zeta_3d.py assemble  # ffmpeg: assets/zeta-3d.mp4 + zeta-flyover.gif
 
-The mpmath grid is cached in /tmp (same convention as banner.py);
-delete /tmp/zeta3d_*.npy to recompute.
+The mpmath grid is cached in ~/workspace/zeta3d-scratch (this machine's
+/tmp is a small tmpfs); delete the zeta3d_*.npy files there to recompute.
 """
 import os
 import sys
@@ -36,11 +36,12 @@ import sys
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GRID_CACHE = "/tmp/zeta3d_grid.npy"    # (1001, 121) log|zeta|, t rows, sigma cols
-LINE_CACHE = "/tmp/zeta3d_line.npy"    # (5001,) log|zeta(1/2 + it)|
-ZEROS_CACHE = "/tmp/zeta3d_zeros.npy"  # (9,) heights of the first nine zeros
-FRAMES_DIR = "/tmp/zeta3d_frames"
-STILLS_DIR = "/tmp/zeta3d_stills"
+SCRATCH = os.path.expanduser("~/workspace/zeta3d-scratch")
+GRID_CACHE = os.path.join(SCRATCH, "zeta3d_grid.npy")    # (1001, 121) log|zeta|
+LINE_CACHE = os.path.join(SCRATCH, "zeta3d_line.npy")    # (5001,) log|zeta(1/2+it)|
+ZEROS_CACHE = os.path.join(SCRATCH, "zeta3d_zeros.npy")  # (9,) zero heights
+FRAMES_DIR = os.path.join(SCRATCH, "frames")
+STILLS_DIR = os.path.join(SCRATCH, "stills")
 
 SIGMA = (0.0, 1.0)
 TMAX = 50.0
@@ -282,9 +283,11 @@ def frames():
     mesh = build_mesh(data[0])
     fig, ax, vig = make_fig()
     for i in range(N_FRAMES):
+        out = os.path.join(FRAMES_DIR, f"frame_{i:03d}.png")
+        if os.path.exists(out):
+            continue  # deterministic render: safe to resume a partial run
         draw_frame(fig, ax, vig, data, mesh, i)
-        fig.savefig(os.path.join(FRAMES_DIR, f"frame_{i:03d}.png"),
-                    dpi=100, facecolor=BG)
+        fig.savefig(out, dpi=100, facecolor=BG)
         if i % 24 == 0:
             print("frame", i, flush=True)
     print("done", N_FRAMES, "frames")
