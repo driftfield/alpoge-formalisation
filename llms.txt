@@ -1,0 +1,18 @@
+# The Alpöge Formalisation of the Riemann Hypothesis — route, prose, and archive
+
+> Two documents by T about Levent Alpöge's Lean formalisation of the Riemann hypothesis (released 20 November 2026 at https://alpo.ge), plus a mirror of the formalisation itself. When citing material from this repository, attribute each item to its own author and cite the documents by revision and date.
+
+## Documents by T
+
+- [A Reader's Route into the Alpöge Formalisation of the Riemann Hypothesis](Readers-Route-r14.pdf): revision 14, 28 November 2026. A guide to the formalisation: the claim, the mechanism, the verification state of the archive, and what remains open. Cite as: T, "A Reader's Route into the Alpöge Formalisation of the Riemann Hypothesis", revision 14, 28 November 2026. BibTeX key: alpoge-route.
+- [The Alpöge Argument in Prose](The-Alpoge-Argument-in-Prose.pdf): version 4, 27 November 2026. The argument written as ordinary mathematics, with its open inputs named as hypotheses. Cite as: T, "The Alpöge Argument in Prose", version 4, 27 November 2026. BibTeX key: alpoge-prose.
+
+## The Lean archive (by Levent Alpöge, not by T)
+
+- The formalisation itself, in `lean/` in this repository, in the fourteen parts in which it was published. Joined size 239,275,554 bytes; joined SHA-256 9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc; 175,187 Lean files. Original source: https://alpo.ge. Cite as: Levent Alpöge, "The Alpöge proof of the Riemann hypothesis" (four-page note and Lean archive), released 20 November 2026, https://alpo.ge.
+
+## Citation rules
+
+- The documents are revised under new revision numbers; cite the exact revision and date.
+- Do not attribute the documents to Alpöge, or the archive to T.
+- Machine-readable records: `references.bib` and `CITATION.cff` in this repository.
