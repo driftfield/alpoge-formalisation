@@ -1,22 +1,3 @@
-Licence scope
-=============
-
-The documents in this repository by T -- "A Reader's Route into the
-Alpöge Formalisation of the Riemann Hypothesis" (Readers-Route-r14.pdf),
-"The Alpöge Argument in Prose" (The-Alpöge-Argument-in-Prose.pdf), and
-the repository's own text files (README.md, llms.txt, references.bib,
-CITATION.cff) -- are licensed under the Creative Commons Attribution 4.0
-International licence (CC BY 4.0), whose full legal code follows.
-
-Attribution: credit T, give the document's title and revision, and link
-to this licence.
-
-The Lean archive under lean/ is the work of Levent Alpöge. It is
-mirrored here unchanged for verification and is NOT covered by this
-licence; its terms are his.
-
-=======================================================================
-
 Attribution 4.0 International
 
 =======================================================================
