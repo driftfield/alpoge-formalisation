@@ -54,7 +54,7 @@ def main():
     from matplotlib.colors import LinearSegmentedColormap
     from scipy.ndimage import gaussian_filter
 
-    field = gaussian_filter(compute_field(), sigma=1.1, mode="nearest")
+    field = gaussian_filter(compute_field(), sigma=(1.5, 1.0), mode="nearest")
 
     ink_cmap = LinearSegmentedColormap.from_list(
         "ink",
@@ -65,7 +65,7 @@ def main():
             (0.65, "#14507c"),
             (0.80, "#0072b2"),
             (0.92, "#56b4e9"),
-            (1.00, "#cfeefb"),
+            (1.00, "#a8d8f0"),
         ],
     )
 
@@ -82,17 +82,43 @@ def main():
         origin="lower",
         aspect="auto",
         cmap=ink_cmap,
-        vmin=-3.2,
-        vmax=2.4,
+        vmin=-2.6,
+        vmax=1.8,
         interpolation="bilinear",
         zorder=1,
     )
 
+    # faint contour lines over the field, to give it a topographic grain
+    sigmas = np.linspace(*SIGMA, N_SIGMA)
+    ts = np.linspace(0.0, TMAX, N_T)
+    ax.contour(
+        sigmas, ts, field,
+        levels=np.linspace(-2.4, 1.6, 13),
+        colors="white",
+        alpha=0.085,
+        linewidths=0.6,
+        zorder=1,
+    )
+
+    # soft vignette, to give the field depth at the corners
+    yy, xx = np.mgrid[0:260, 0:800]
+    r2 = ((xx - 400) / 460.0) ** 2 + ((yy - 130) / 175.0) ** 2
+    vig = np.clip(r2 - 0.55, 0, 1) * 0.20
+    ax.imshow(
+        vig,
+        extent=[*SIGMA, 0, TMAX],
+        origin="lower",
+        aspect="auto",
+        cmap=LinearSegmentedColormap.from_list("vig", ["#000000", "#000000"]),
+        alpha=vig,
+        zorder=2,
+    )
+
     # --- dark gradient on the left, for text legibility -------------------
-    grad = np.linspace(0.84, 0.0, 512).reshape(1, -1)
+    grad = np.linspace(0.80, 0.0, 512).reshape(1, -1)
     ax.imshow(
         grad,
-        extent=[0.0, 0.66, 0, TMAX],
+        extent=[0.0, 0.62, 0, TMAX],
         origin="lower",
         aspect="auto",
         cmap=LinearSegmentedColormap.from_list("shade", ["#000000", "#000000"]),
@@ -119,18 +145,19 @@ def main():
             textcoords="offset points",
             fontsize=10,
             color="#f0e442",
-            alpha=0.9,
+            alpha=0.95,
             family="serif",
+            path_effects=[pe.withStroke(linewidth=2.4, foreground="#03263f", alpha=0.9)],
             zorder=7,
         )
 
     # --- text ---------------------------------------------------------------
     shadow = [pe.withSimplePatchShadow(offset=(1.5, -1.5), alpha=0.55)]
     ax.text(
-        0.035, 0.665,
-        "A Reader's Route into the Alpöge\nFormalisation of the Riemann Hypothesis",
+        0.035, 0.685,
+        "A Reader's Route into the\nAlpöge Formalisation of the\nRiemann Hypothesis",
         transform=ax.transAxes,
-        fontsize=26,
+        fontsize=23,
         fontweight="bold",
         family="serif",
         color="#f5f9fc",
@@ -140,10 +167,10 @@ def main():
         zorder=8,
     )
     ax.text(
-        0.037, 0.475,
+        0.037, 0.435,
         "Documents by T  ·  Lean 4 formalisation, kernel-checked",
         transform=ax.transAxes,
-        fontsize=13.5,
+        fontsize=12.5,
         family="serif",
         style="italic",
         color="#bfd9e8",
@@ -155,7 +182,7 @@ def main():
         0.037, 0.055,
         "log |ζ(σ + it)| over the critical strip — the dots are the first nine zeros, on σ = ½",
         transform=ax.transAxes,
-        fontsize=11,
+        fontsize=10.5,
         family="serif",
         color="#8fb4c9",
         va="center",
