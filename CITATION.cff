@@ -12,9 +12,13 @@ abstract: >-
   each claim graded at the strength its evidence supports.
 keywords:
   - Riemann hypothesis
-  - Lean formalisation
+  - generalised Riemann hypothesis
+  - Dirichlet L-functions
+  - Lean 4
+  - Mathlib
+  - formal verification
   - analytic number theory
-  - proof verification
+  - proof checking
 references:
   - type: generic
     title: "The Alpöge Argument in Prose"

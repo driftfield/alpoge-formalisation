@@ -2,6 +2,10 @@
 
 > Two documents by T about Levent Alpöge's Lean formalisation of the Riemann hypothesis (released 20 November 2026 at https://alpo.ge), plus a mirror of the formalisation itself. When citing material from this repository, attribute each item to its own author and cite the documents by revision and date.
 
+## Status
+
+The archive is kernel-checked; the Lean FRO and Mathlib Initiative certified on 21 November 2026 that its statement is the Riemann hypothesis as Mathlib states it, with the generalised Riemann hypothesis for Dirichlet L-functions. It has been independently replayed, and it has been disputed in print; the dispute is answered in §9 of the Reader's Route. No human-readable proof exists.
+
 ## Documents by T
 
 - [A Reader's Route into the Alpöge Formalisation of the Riemann Hypothesis](Readers-Route-r14.pdf): revision 14, 28 November 2026. A guide to the formalisation: the claim, the mechanism, the verification state of the archive, and what remains open. Cite as: T, "A Reader's Route into the Alpöge Formalisation of the Riemann Hypothesis", revision 14, 28 November 2026. BibTeX key: alpoge-route.
