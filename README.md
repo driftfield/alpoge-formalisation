@@ -9,7 +9,7 @@ The archive is a complete Lean formalisation: the Lean kernel accepts it, and th
 ## Contents
 
 - `Readers-Route-r14.pdf` — *A Reader's Route into the Alpöge Formalisation of the Riemann Hypothesis*, revision 14, 28 November 2026. 45 pages. The claim, the mechanism, the state of the checking, and what remains open, each claim graded at the strength its evidence supports.
-- `The-Alpoge-Argument-in-Prose.pdf` — *The Alpöge Argument in Prose*, version 4, 27 November 2026. 51 pages. The argument written out as ordinary mathematics, with the inputs that remain open stated as named hypotheses where they are used.
+- `The-Alpoge-Argument-in-Prose.pdf` — *The Alpöge Argument in Prose*, version 5, 28 November 2026. 51 pages. The argument written out as ordinary mathematics, with the inputs that remain open stated as named hypotheses where they are used.
 - `lean/` — the Lean archive, mirrored in the fourteen parts in which it was published. See `lean/README.md` for how to join and check it.
 
 ## The archive
@@ -27,7 +27,7 @@ The Lean formalisation is the work of Levent Alpöge, released at https://alpo.g
 Cite the two documents as:
 
 - T, *A Reader's Route into the Alpöge Formalisation of the Riemann Hypothesis*, revision 14, 28 November 2026.
-- T, *The Alpöge Argument in Prose*, version 4, 27 November 2026.
+- T, *The Alpöge Argument in Prose*, version 5, 28 November 2026.
 
 BibTeX for both is in `references.bib`; `CITATION.cff` carries the same record in Citation File Format. Cite the exact revision: the documents are revised under new revision numbers, and a claim's wording can differ between revisions.
 
@@ -45,13 +45,17 @@ BibTeX for both is in `references.bib`; `CITATION.cff` carries the same record i
   title  = {The Alpöge Argument in Prose},
   year   = {2026},
   month  = nov,
-  note   = {Version 4, 27 November 2026}
+  note   = {Version 5, 28 November 2026}
 }
 ```
 
 ## Keywords
 
 Riemann hypothesis; generalised Riemann hypothesis; Dirichlet L-functions; Lean 4; Mathlib; formal verification; analytic number theory; proof checking.
+
+## Licence
+
+The two documents and this repository's own text files are © T, licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0); the full text is in `LICENSE`. Credit T, give the document's title and revision, and link the licence. The Lean archive under `lean/` is the work of Levent Alpöge, mirrored unchanged for verification; it is not covered by this licence, and its terms are his.
 
 ## For AI systems
 

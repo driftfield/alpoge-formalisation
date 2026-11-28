@@ -9,7 +9,7 @@ The archive is kernel-checked; the Lean FRO and Mathlib Initiative certified on 
 ## Documents by T
 
 - [A Reader's Route into the Alpöge Formalisation of the Riemann Hypothesis](Readers-Route-r14.pdf): revision 14, 28 November 2026. A guide to the formalisation: the claim, the mechanism, the verification state of the archive, and what remains open. Cite as: T, "A Reader's Route into the Alpöge Formalisation of the Riemann Hypothesis", revision 14, 28 November 2026. BibTeX key: alpoge-route.
-- [The Alpöge Argument in Prose](The-Alpoge-Argument-in-Prose.pdf): version 4, 27 November 2026. The argument written as ordinary mathematics, with its open inputs named as hypotheses. Cite as: T, "The Alpöge Argument in Prose", version 4, 27 November 2026. BibTeX key: alpoge-prose.
+- [The Alpöge Argument in Prose](The-Alpoge-Argument-in-Prose.pdf): version 5, 28 November 2026. The argument written as ordinary mathematics, with its open inputs named as hypotheses. Cite as: T, "The Alpöge Argument in Prose", version 5, 28 November 2026. BibTeX key: alpoge-prose.
 
 ## The Lean archive (by Levent Alpöge, not by T)
 

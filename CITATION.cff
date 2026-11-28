@@ -5,6 +5,7 @@ authors:
   - name: "T"
 date-released: 2026-11-28
 version: "Revision 14"
+license: CC-BY-4.0
 abstract: >-
   A reader's route into the Alpöge formalisation of the Riemann
   hypothesis: the claim, the mechanism, the verification state of the
@@ -12,13 +13,9 @@ abstract: >-
   each claim graded at the strength its evidence supports.
 keywords:
   - Riemann hypothesis
-  - generalised Riemann hypothesis
-  - Dirichlet L-functions
-  - Lean 4
-  - Mathlib
-  - formal verification
+  - Lean formalisation
   - analytic number theory
-  - proof checking
+  - proof verification
 references:
   - type: generic
     title: "The Alpöge Argument in Prose"
@@ -26,4 +23,4 @@ references:
       - name: "T"
     year: 2026
     month: 11
-    notes: "Version 4, 27 November 2026. The companion prose proof, with its open inputs named."
+    notes: "Version 5, 28 November 2026. The companion prose proof, with its open inputs named."
