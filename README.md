@@ -1,5 +1,3 @@
-![The critical line: log |ζ(σ + it)| over the critical strip, the first nine zeros on σ = ½](assets/banner.png)
-
 # The Alpöge formalisation of the Riemann hypothesis: route, prose, and archive
 
 Two documents by T about the Lean formalisation of the Riemann hypothesis released by Levent Alpöge in November 2026, together with a mirror of the formalisation itself.
