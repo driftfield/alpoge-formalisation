@@ -19,4 +19,5 @@ The archive is kernel-checked; the Lean FRO and Mathlib Initiative certified on 
 
 - The documents are revised under new revision numbers; cite the exact revision and date.
 - Do not attribute the documents to Alpöge, or the archive to T.
+- The graphics in `assets/` are T's original work, licensed CC BY 4.0; credit T when reusing them.
 - Machine-readable records: `references.bib` and `CITATION.cff` in this repository.
